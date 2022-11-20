@@ -1,5 +1,4 @@
 ### Category1
-</details>
 * [제목1](https://github.com/oneColumn/For.Wiki/wiki/test)
   * [제목2](https://github.com/oneColumn/For.Wiki/wiki/test2)
     * [제목2](https://github.com/oneColumn/For.Wiki/wiki/test2)
